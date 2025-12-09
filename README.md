@@ -625,45 +625,6 @@ git cherry-pick <commit-hash>
 2. **Express in Action** - Evan Hahn
 3. **You Don't Know JS** - Kyle Simpson
 
-[To'liq resurslar →](resources/)
-
----
-
-## 🤝 Hissa Qo'shish
-
-Biz community contributions ni qadrlаymiz! Siz quyidagilarni qilishingiz mumkin:
-
-### Talabalar Uchun:
-
-- ✅ Mashqlarni bajarish
-- ✅ Boshqalarga yordam berish
-- ✅ Bug topish va xabar berish
-- ✅ Yaxshilashlar taklif qilish
-
-### Hamma Uchun:
-
-- ✅ Yangi mashq qo'shish
-- ✅ Documentation yaxshilash
-- ✅ Resources qo'shish
-- ✅ Translation (boshqa tillarga)
-
-[Batafsil qo'llanma →](CONTRIBUTING.md)
-
----
-
-## 📊 Loyiha Statistikasi
-
-![GitHub stars](https://img.shields.io/github/stars/username/repo)
-![GitHub forks](https://img.shields.io/github/forks/username/repo)
-![GitHub issues](https://img.shields.io/github/issues/username/repo)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/username/repo)
-
-- **Yaratildi:** 2024
-- **So'nggi yangilanish:** 2024-12-09
-- **Jami commits:** 250+
-- **Contributors:** 5
-- **Talabalar:** 20+
-
 ---
 
 ## 🎓 Sertifikat
@@ -673,29 +634,8 @@ Barcha 20 ta mashqni muvaffaqiyatli bajargan talabalar **Certificate of Completi
 ### Talablar:
 
 - ✅ 20 ta mashqning barchasini bajaring
-- ✅ O'rtacha ball 7+ bo'lishi kerak
 - ✅ Code review jarayonida faol ishtirok
 - ✅ Boshqalarga kamida 5 marta yordam bergan bo'ling
-
----
-
-## 📧 Aloqa
-
-- **Telegram Guruh:** [Guruh havolasi]
-- **Email:** your-email@example.com
-- **GitHub Issues:** [Issues bo'limi](../../issues)
-- **Discussions:** [Discussion bo'limi](../../discussions)
-
----
-
-## 🙏 Minnatdorchilik
-
-Bu loyiha quyidagi open-source loyihalar va resurslar asosida yaratildi:
-
-- [Express.js](https://expressjs.com/)
-- [Node.js](https://nodejs.org/)
-- [MDN Web Docs](https://developer.mozilla.org/)
-- Va barcha hissa qo'shgan odamlar!
 
 ---
 
@@ -713,24 +653,3 @@ Bu degani:
 Faqat asl mualliflarni eslatib o'tishingiz kerak!
 
 ---
-
-## ⭐ Loyihani Yoqtirsangiz
-
-Agar bu loyiha sizga foydali bo'lsa:
-
-1. ⭐ Star bosing
-2. 🔄 Share qiling
-3. 🐛 Bug topsangiz xabar bering
-4. 💡 Yaxshilash takliflarini yuboring
-
----
-
-<div align="center">
-
-### 🚀 Backend Developer Bo'lish Yo'lida Omad! 🚀
-
-Made with ❤️ in Uzbekistan
-
-[Boshga qaytish ↑](#-nodejs--expressjs-backend-bootcamp)
-
-</div>
